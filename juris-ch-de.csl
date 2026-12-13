@@ -15,6 +15,7 @@
     <rights license="http://creativecommons.org/licenses/by-sa/3.0/">This work is licensed under a Creative Commons Attribution-ShareAlike 3.0 License</rights>
     <law-module types="legal_case"/>
   </info>
+  <locale>
     <court-class name="b0" country="ch" courts="fsc"/>
     <court-class name="b1" country="ch" courts="fac fcc"/>
     <court-class name="bpat" country="ch" courts="fpc"/>
